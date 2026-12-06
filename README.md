@@ -39,7 +39,7 @@ xdelta를 직접 쓰셔도 됩니다. 이때는 Redump와 같은 일본판 데�
 
 ## 제작
 
-- 원본 한글패치: 라즈벤티님 (허락을 받아 개선)
+- 원본 한글패치: [라즈벤티님](https://razventi.github.io/codeplay/categories/policenauts/) (허락을 받아 개선)
 - 개선판: JhoPD (마이콜&은유 아빠). 디스크 분석, 번역 대조, 도구 제작은 AI(Anthropic의 Claude)와 함께 했고, 번역 수정과 플레이 검수는 직접 했습니다.
 
 오류 제보: [Issues](https://github.com/jho-pd/policenauts-saturn-ko/issues)
