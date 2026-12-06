@@ -2,6 +2,8 @@
 
 『폴리스너츠』 세가새턴판(1996, 코나미) 한국어 패치 개선판입니다. (폴리스너츠 한글패치, 폴리스너츠 한글판, Policenauts Korean patch)
 
+소개 페이지: https://jho-pd.github.io/policenauts-saturn-ko/
+
 라즈벤티님이 만든 세가새턴판 한글패치를 바탕으로, 허락을 받아 읽기 편하고 원문에 더 가깝게 다듬었습니다.
 
 - 다운로드: [Releases](https://github.com/jho-pd/policenauts-saturn-ko/releases) 에서 최신 버전을 받으세요.
