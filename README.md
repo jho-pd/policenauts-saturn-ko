@@ -4,7 +4,7 @@
 
 소개 페이지: https://jho-pd.github.io/policenauts-saturn-ko/
 
-라즈벤티님이 만든 세가새턴판 한글패치를 바탕으로, 허락을 받아 읽기 편하고 원문에 더 가깝게 다듬었습니다.
+라즈벤티님이 만든 세가새턴판 한글패치를 바탕으로, 허락을 받아 읽기 편하게 다듬었습니다.
 
 - 다운로드: [Releases](https://github.com/jho-pd/policenauts-saturn-ko/releases) 에서 최신 버전을 받으세요.
 - 이 저장소에는 게임 데이터가 없습니다. 갖고 계신 일본판 원본 디스크 이미지 3장에 패치를 적용해서 씁니다.
